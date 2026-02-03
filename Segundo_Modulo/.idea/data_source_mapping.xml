@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="das://e8601b95-ecd9-4388-bef0-5f43a66705e8/database/postgres/schema/public.sql" value="e8601b95-ecd9-4388-bef0-5f43a66705e8" />
+  </component>
+</project>
